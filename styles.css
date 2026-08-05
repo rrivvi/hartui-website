@@ -87,8 +87,8 @@ p {
 }
 
 button.a {
-  background-color: #E00C5C;
-  border-color: #E00C5C;
+  background-color: #3d18e2;
+  border-color: #3d18e2;
 }
 
 .e {
@@ -182,7 +182,7 @@ button {
 
 .unlicense
 {
-  background-color: #E00C5C !important;
-  border: 1px solid #b82964 !important;
+  background-color: #3d18e2 !important;
+  border: 1px solid #2f1e7c !important;
   color: rgb(255, 255, 255) !important;
 }
