@@ -540,12 +540,12 @@
         "Description": "Gets or sets the selected date. The time portion is discarded,\nleaving only the date."
       },
       {
-        "Name": "Theme",
-        "Description": "Specifies whether the date picker dialog opens using the\nLight or Dark theme."
+        "Name": "DialogBackColor",
+        "Description": "Sets the background color of the date picker dialog."
       },
       {
-        "Name": "EnableThemeChangeButton",
-        "Description": "Determines whether the dialog displays a button that allows the\nuser to switch between light and dark themes."
+        "Name": "DialogForeColor",
+        "Description": "Sets the foreground color used by the date picker dialog."
       },
       {
         "Name": "PickerPosition",
@@ -554,26 +554,9 @@
       {
         "Name": "ShowIcon",
         "Description": "Determines whether the calendar icon is displayed next to the\nselected date."
-      },
-      {
-        "Name": "Icon",
-        "Description": "Sets the image displayed beside the selected date."
-      },
-      {
-        "Name": "IconTint",
-        "Description": "Tints the displayed calendar icon."
-      },
-      {
-        "Name": "Rounding",
-        "Description": "Controls the corner radius of the control."
       }
     ],
-    "Methods": [
-      {
-        "Name": "ShowDialog()",
-        "Description": "Opens the date picker dialog programmatically."
-      }
-    ],
+    "Methods": [],
     "Events": [
       {
         "Name": "DateChanged",
