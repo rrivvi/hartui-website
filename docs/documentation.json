@@ -229,16 +229,12 @@
         "Description": "Controls the size of the buttons displayed inside the dialog."
       },
       {
-        "Name": "Rounding",
+        "Name": "DialogRounding",
         "Description": "Controls the corner radius of the dialog window."
       },
       {
-        "Name": "BackColor",
-        "Description": "The dialog background color."
-      },
-      {
-        "Name": "ForeColor",
-        "Description": "The dialog text color."
+        "Name": "Rounding",
+        "Description": "Controls the corner radius of the dialog buttons."
       },
       {
         "Name": "OKText",
@@ -259,12 +255,12 @@
     ],
     "Methods": [
       {
-        "Name": "ShowDialog(Form parentForm, string description, string title = \"\")",
-        "Description": "Displays a dialog containing the specified message using an OK button."
+        "Name": "Task<DialogResult> ShowDialog(Form parentForm, string description, string title = \"\")",
+        "Description": "Displays a dialog containing the specified message using an OK\nbutton."
       },
       {
-        "Name": "ShowDialog(Form parentForm, string description, string title, MessageBoxButtons messageBoxButtons)",
-        "Description": "Displays a dialog using the specified button layout and returns the user's selection."
+        "Name": "Task<DialogResult> ShowDialog(Form parentForm, string description, string title, MessageBoxButtons messageBoxButtons)",
+        "Description": "Displays a dialog using the specified button layout and returns\nthe user's selection."
       }
     ],
     "Events": []
