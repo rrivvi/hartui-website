@@ -12,6 +12,7 @@ cuiMessageDialog
 cuiOpenFolderDialog
 cuiTaskbarBadgeController
 cuiTaskbarStateController
+cuiTitleBarCustomizer
 cuiTooltipHover
 |
 cuiButton

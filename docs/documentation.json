@@ -373,6 +373,33 @@
     "Events": []
   },
   {
+    "FileName": "cuiTitleBarCustomizer.html",
+    "RelativePath": "components/cuiTitleBarCustomizer.html",
+    "Kind": "Components",
+    "Header": "cuiTitleBarCustomizer",
+    "Summary": "Toggles a form's native title bar between light and dark mode. On Windows\n11, it can additionally override the title bar's background and text\ncolors.",
+    "Properties": [
+      {
+        "Name": "TargetForm",
+        "Description": "The form whose title bar will be customized."
+      },
+      {
+        "Name": "DarkMode",
+        "Description": "Whether the title bar should use dark mode."
+      },
+      {
+        "Name": "TitleBarBackColor",
+        "Description": "The background color of the title\nbar. Leave empty for the default color (let Windows decide).\nCaution\nThis property only works on Windows 11"
+      },
+      {
+        "Name": "TitleBarTextColor",
+        "Description": "The color of the title bar text.\nLeave empty for the default color (let Windows decide).\nCaution\nThis property only works on Windows 11"
+      }
+    ],
+    "Methods": [],
+    "Events": []
+  },
+  {
     "FileName": "cuiTooltipHover.html",
     "RelativePath": "components/cuiTooltipHover.html",
     "Kind": "Components",
