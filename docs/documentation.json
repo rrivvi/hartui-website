@@ -1112,6 +1112,10 @@
         "Description": "Gets or sets the current progress value."
       },
       {
+        "Name": "MinValue",
+        "Description": "Specifies the minimum progress value."
+      },
+      {
         "Name": "MaxValue",
         "Description": "Specifies the maximum progress value."
       },
@@ -1137,6 +1141,10 @@
       {
         "Name": "Value",
         "Description": "Gets or sets the current progress value."
+      },
+      {
+        "Name": "MinValue",
+        "Description": "Specifies the minimum progress value."
       },
       {
         "Name": "MaxValue",
