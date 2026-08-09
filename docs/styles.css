@@ -118,6 +118,36 @@ header p {
   border-radius: 8px;
 }
 
+.list p {
+    cursor: pointer;
+    user-select: none;
+    position: relative;
+    padding-left: 40px;
+    background-position: 17px 1px;
+}
+
+.list p::before {
+    content: "›";
+    position: absolute;
+    left: 4px;
+    font-size: 18px;
+    line-height: 18px;
+    transition: transform 0.2s ease; 
+}
+
+.list.open p::before {
+    transform: rotate(90deg);
+}
+
+.list:not(.open):not(#l3) li {
+    opacity: 0;
+    height: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
 .list li {
   background-color: rgba(48, 48, 48, 0.25);
   color: rgb(187, 187, 187);

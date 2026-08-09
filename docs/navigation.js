@@ -204,3 +204,11 @@ function scrollToHash() {
 }
 
 fetch_and_process_list();
+
+document.querySelectorAll(".list p").forEach(title => {
+  title.parentElement.classList.toggle("open");
+    title.addEventListener("click", event => {
+        event.stopPropagation();
+        title.parentElement.classList.toggle("open");
+    });
+});
