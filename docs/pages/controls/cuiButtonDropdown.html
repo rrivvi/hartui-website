@@ -1,0 +1,87 @@
+<link rel="stylesheet" href="../entry.css" />
+
+<h1>cuiButtonDropdown</h1>
+
+<p> 
+    A button with an arrow, that opens a customizable drop-down menu when pressed. Each menu item can contain text and an optional
+    image, with a dedicated event raised when an item is selected.
+</p>
+
+<h2>Important Properties</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Property</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>Items</code></td>
+            <td>
+                Contains the items displayed in the drop-down menu. Each item is a custom
+                <code>DropdownItem</code> that can have an image and text supplied.
+            </td>
+        </tr>
+        <tr>
+            <td><code>MaxDropDownHeight</code></td>
+            <td>
+                Sets the maximum height of the drop-down popup.
+            </td>
+        </tr>
+        <tr>
+            <td><code>ItemHeight</code></td>
+            <td>
+                Sets the height of each item in the drop-down popup.
+            </td>
+        </tr>
+        <tr>
+            <td><code>DropDownBackgroundColor</code></td>
+            <td>
+                Sets the background color of the drop-down popup.
+            </td>
+        </tr>
+        <tr>
+            <td><code>DropDownForeColor</code></td>
+            <td>
+                Sets the foreground color used by the drop-down popup.
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<h2>Events</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Event</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>ItemClicked</code></td>
+            <td>
+                Occurs when the user selects an item from the drop-down. The event arguments provide both the selected
+                item's index and its <code>DropdownItem</code> instance.
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="block" id="caution">
+    <strong>Caution</strong><br>
+    <code>cuiButtonDropdown</code> does not maintain a
+    selected item. Selecting an entry only raises <code>ItemClicked</code>; the selected item is not stored by the
+    control.
+</div>
+
+<br>
+
+<div class="block">
+    <strong>Note</strong><br>
+    The <code>CheckButton</code> and <code>Checked</code> properties inherited
+    from <code>cuiButton</code> are hidden and have no effect on this control.
+</div>

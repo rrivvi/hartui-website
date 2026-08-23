@@ -16,6 +16,7 @@ cuiTitleBarCustomizer
 cuiTooltipHover
 |
 cuiButton
+cuiButtonDropdown
 cuiButtonGroup
 cuiCalendarDatePicker
 cuiChartLine

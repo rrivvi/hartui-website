@@ -495,6 +495,42 @@
     ]
   },
   {
+    "FileName": "cuiButtonDropdown.html",
+    "RelativePath": "controls/cuiButtonDropdown.html",
+    "Kind": "Controls",
+    "Header": "cuiButtonDropdown",
+    "Summary": "A button with an arrow, that opens a customizable drop-down menu when pressed. Each menu item can contain text and an optional\nimage, with a dedicated event raised when an item is selected.",
+    "Properties": [
+      {
+        "Name": "Items",
+        "Description": "Contains the items displayed in the drop-down menu. Each item is a custom\nDropdownItem that can have an image and text supplied."
+      },
+      {
+        "Name": "MaxDropDownHeight",
+        "Description": "Sets the maximum height of the drop-down popup."
+      },
+      {
+        "Name": "ItemHeight",
+        "Description": "Sets the height of each item in the drop-down popup."
+      },
+      {
+        "Name": "DropDownBackgroundColor",
+        "Description": "Sets the background color of the drop-down popup."
+      },
+      {
+        "Name": "DropDownForeColor",
+        "Description": "Sets the foreground color used by the drop-down popup."
+      }
+    ],
+    "Methods": [],
+    "Events": [
+      {
+        "Name": "ItemClicked",
+        "Description": "Occurs when the user selects an item from the drop-down. The event arguments provide both the selected\nitem's index and its DropdownItem instance."
+      }
+    ]
+  },
+  {
     "FileName": "cuiButtonGroup.html",
     "RelativePath": "controls/cuiButtonGroup.html",
     "Kind": "Controls",
@@ -948,6 +984,30 @@
     "Summary": "A list box with rounded corners, customizable item\nappearance, and hover highlighting.",
     "Properties": [
       {
+        "Name": "Items",
+        "Description": "Gets the collection of items displayed by the list box."
+      },
+      {
+        "Name": "SelectedItem",
+        "Description": "Gets the currently selected item."
+      },
+      {
+        "Name": "SelectedIndex",
+        "Description": "Gets or sets the index of the currently selected item."
+      },
+      {
+        "Name": "SelectedIndices",
+        "Description": "Gets the indices of all currently selected items."
+      },
+      {
+        "Name": "SelectionMode",
+        "Description": "Determines how items can be selected."
+      },
+      {
+        "Name": "ItemHeight",
+        "Description": "Controls the height of individual items."
+      },
+      {
         "Name": "Rounding",
         "Description": "Controls the rounding of the list box itself."
       },
@@ -960,7 +1020,20 @@
         "Description": "Gets the index of the item currently under the mouse pointer, or -1 if none."
       }
     ],
-    "Methods": [],
+    "Methods": [
+      {
+        "Name": "GetSelected(int)",
+        "Description": "Gets whether the item at the specified index is selected."
+      },
+      {
+        "Name": "SetSelected(int, bool)",
+        "Description": "Sets whether the item at the specified index is selected."
+      },
+      {
+        "Name": "ClearSelected()",
+        "Description": "Clears the current selection."
+      }
+    ],
     "Events": []
   },
   {
@@ -1577,7 +1650,7 @@
       },
       {
         "Name": "PasswordChar",
-        "Description": "Displays password characters instead of the entered text."
+        "Description": "Determines whether the entered text is displayed using the system password character."
       },
       {
         "Name": "UnderlinedStyle",
@@ -1590,6 +1663,22 @@
       {
         "Name": "Rounding",
         "Description": "Controls the corner radius of the text box."
+      },
+      {
+        "Name": "TextOffset",
+        "Description": "Adjusts the position of the text inside the text box."
+      },
+      {
+        "Name": "ImageExpand",
+        "Description": "Adjusts the size of the displayed image."
+      },
+      {
+        "Name": "ImageOffset",
+        "Description": "Adjusts the position of the displayed image."
+      },
+      {
+        "Name": "ImageTextSpacing",
+        "Description": "Controls the space between the image and the text."
       }
     ],
     "Methods": [
@@ -1626,11 +1715,11 @@
       },
       {
         "Name": "IsCardValid",
-        "Description": "Indicates whether the entered number is long enough to identify a supported card provider."
+        "Description": "Indicates whether the entered number has a valid length and matches a supported card provider."
       },
       {
         "Name": "PasswordChar",
-        "Description": "Displays password characters instead of the entered text."
+        "Description": "Determines whether the entered text is displayed using the system password character."
       },
       {
         "Name": "UnderlinedStyle",
@@ -1639,6 +1728,14 @@
       {
         "Name": "Rounding",
         "Description": "Controls the corner radius of the text box."
+      },
+      {
+        "Name": "TextOffset",
+        "Description": "Adjusts the position of the text inside the text box."
+      },
+      {
+        "Name": "ImageTextSpacing",
+        "Description": "Controls the space between the image and the text."
       }
     ],
     "Methods": [
