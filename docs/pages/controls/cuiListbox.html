@@ -18,6 +18,30 @@
     </thead>
     <tbody>
         <tr>
+            <td><code>Items</code></td>
+            <td>Gets the collection of items displayed by the list box.</td>
+        </tr>
+        <tr>
+            <td><code>SelectedItem</code></td>
+            <td>Gets the currently selected item.</td>
+        </tr>
+        <tr>
+            <td><code>SelectedIndex</code></td>
+            <td>Gets or sets the index of the currently selected item.</td>
+        </tr>
+        <tr>
+            <td><code>SelectedIndices</code></td>
+            <td>Gets the indices of all currently selected items.</td>
+        </tr>
+        <tr>
+            <td><code>SelectionMode</code></td>
+            <td>Determines how items can be selected.</td>
+        </tr>
+        <tr>
+            <td><code>ItemHeight</code></td>
+            <td>Controls the height of individual items.</td>
+        </tr>
+        <tr>
             <td><code>Rounding</code></td>
             <td>Controls the rounding of the list box itself.</td>
         </tr>
@@ -32,18 +56,34 @@
     </tbody>
 </table>
 
+<h2>Methods</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Method</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>GetSelected(int)</code></td>
+            <td>Gets whether the item at the specified index is selected.</td>
+        </tr>
+        <tr>
+            <td><code>SetSelected(int, bool)</code></td>
+            <td>Sets whether the item at the specified index is selected.</td>
+        </tr>
+        <tr>
+            <td><code>ClearSelected()</code></td>
+            <td>Clears the current selection.</td>
+        </tr>
+    </tbody>
+</table>
+
 <div class="block" id="info">
     <strong>Tip</strong><br>
-    Since <code>cuiListbox</code> inherits from <code>ListBox</code>, you can
-    use the standard <code>Items</code>, <code>SelectedItem</code>,
-    <code>SelectedIndex</code>, and related members as usual.
-</div>
-
-<br>
-
-<div class="block" id="caution">
-    <strong>Caution</strong><br>
-    This control always operates in single-selection mode
-    (<code>SelectionMode.One</code>). Changing the <code>SelectionMode</code>
-    property is not supported.
+    <code>cuiListbox</code> provides the familiar <code>Items</code>,
+    <code>SelectedItem</code>, <code>SelectedIndex</code>, and related
+    members, while implementing its own list box behavior and rendering.
 </div>
