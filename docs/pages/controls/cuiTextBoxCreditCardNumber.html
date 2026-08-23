@@ -31,11 +31,11 @@
         </tr>
         <tr>
             <td><code>IsCardValid</code></td>
-            <td>Indicates whether the entered number is long enough to identify a supported card provider.</td>
+            <td>Indicates whether the entered number has a valid length and matches a supported card provider.</td>
         </tr>
         <tr>
             <td><code>PasswordChar</code></td>
-            <td>Displays password characters instead of the entered text.</td>
+            <td>Determines whether the entered text is displayed using the system password character.</td>
         </tr>
         <tr>
             <td><code>UnderlinedStyle</code></td>
@@ -44,6 +44,14 @@
         <tr>
             <td><code>Rounding</code></td>
             <td>Controls the corner radius of the text box.</td>
+        </tr>
+        <tr>
+            <td><code>TextOffset</code></td>
+            <td>Adjusts the position of the text inside the text box.</td>
+        </tr>
+        <tr>
+            <td><code>ImageTextSpacing</code></td>
+            <td>Controls the space between the image and the text.</td>
         </tr>
     </tbody>
 </table>
@@ -100,7 +108,7 @@
 
 <div class="block" id="caution">
     <strong>Caution</strong><br>
-    <code>IsCardValid</code> only verifies that the entered number matches the
-    length and prefix of a supported card provider. It does not perform a
-    checksum (Luhn) validation.
+    <code>IsCardValid</code> only verifies that the entered number has a valid
+    length and matches the prefix of a supported card provider. It does not
+    perform a checksum (Luhn) validation.
 </div>
