@@ -166,7 +166,7 @@
       },
       {
         "Name": "ExclusionType",
-        "Description": "Determines how the form appears in screenshots and screen recordings:\n- Disappear - The window is omitted from the captured image.\n- Black - The window is replaced with a black rectangle.\n- None - Disables capture protection."
+        "Description": "Determines how the form appears in screenshots and screen recordings:\n\nDisappear - The window is omitted from the captured image.\nBlack - The window is replaced with a black rectangle.\nNone - Disables capture protection."
       }
     ],
     "Methods": [
@@ -389,11 +389,11 @@
       },
       {
         "Name": "TitleBarBackColor",
-        "Description": "The background color of the title\nbar. Leave empty for the default color (let Windows decide).\nCaution\nThis property only works on Windows 11"
+        "Description": "The background color of the title\nbar. Leave empty for the default color (let Windows decide).\n\n\n\nCaution\nThis property only works on Windows 11"
       },
       {
         "Name": "TitleBarTextColor",
-        "Description": "The color of the title bar text.\nLeave empty for the default color (let Windows decide).\nCaution\nThis property only works on Windows 11"
+        "Description": "The color of the title bar text.\nLeave empty for the default color (let Windows decide).\n\n\n\nCaution\nThis property only works on Windows 11"
       }
     ],
     "Methods": [],
@@ -1764,7 +1764,7 @@
     "RelativePath": "Introduction.html",
     "Kind": "Docs",
     "Header": "Introduction",
-    "Summary": "Welcome to the HartUI documentation.\n\nHartUI is a fork of the original\nCuoreUI library.\nThis project continues its development,\nfixes bugs, adds new controls and components, and keeps the library up to\ndate.",
+    "Summary": "Welcome to the  HartUI documentation.\n\nHartUI is a fork of the original\nCuoreUI library. This project continues its development,\nfixes bugs, adds new controls and components, and keeps the library up to\ndate.",
     "Properties": [],
     "Methods": [],
     "Events": []
