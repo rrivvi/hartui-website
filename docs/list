@@ -18,6 +18,7 @@ cuiTooltipHover
 cuiButton
 cuiButtonDropdown
 cuiButtonGroup
+cuiButtonSimple
 cuiCalendarDatePicker
 cuiChartLine
 cuiCheckbox

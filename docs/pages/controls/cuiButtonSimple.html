@@ -1,0 +1,74 @@
+<link rel="stylesheet" href="../entry.css" />
+
+<h1>cuiButtonSimple</h1>
+
+<p>
+    A cuiButton wchich's hover and pressed colours are derived from the Normal*
+    colours. Checked* colours are still set manually.
+</p>
+
+<h2>Important Properties</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Property</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>UseForecolorAsImageTint</code></td>
+            <td>
+                Determines whether the image tint follows the text color. When
+                enabled, the normal, hovered, and pressed image tints use their
+                corresponding text colors. When disabled, the normal image tint
+                is set independently and the hovered and pressed tints are
+                derived from it. Defaults to <code>true</code>.
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<h2>Color Behavior</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Visual State</th>
+            <th>Color Behavior</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>Normal</code></td>
+            <td>
+                Normal background, outline, text, and image tint colors are
+                supplied through the inherited <code>cuiButton</code>
+                properties. The image tint follows <code>NormalForeColor</code>
+                when <code>UseForecolorAsImageTint</code> is enabled.
+            </td>
+        </tr>
+        <tr>
+            <td><code>Hover</code></td>
+            <td>
+                Background and outline colors are derived by blending their
+                normal colors toward black or white.
+            </td>
+        </tr>
+        <tr>
+            <td><code>Pressed</code></td>
+            <td>
+                Uses the same derivation as the hover state, with a stronger
+                color change.
+            </td>
+        </tr>
+        <tr>
+            <td><code>Checked</code></td>
+            <td>
+                Checked-state background, outline, text, and image tint colors
+                are set them manually, as with <code>cuiButton</code>.
+            </td>
+        </tr>
+    </tbody>
+</table>

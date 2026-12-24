@@ -592,6 +592,21 @@
     ]
   },
   {
+    "FileName": "cuiButtonSimple.html",
+    "RelativePath": "controls/cuiButtonSimple.html",
+    "Kind": "Controls",
+    "Header": "cuiButtonSimple",
+    "Summary": "A cuiButton wchich's hover and pressed colours are derived from the Normal*\ncolours. Checked* colours are still set manually.",
+    "Properties": [
+      {
+        "Name": "UseForecolorAsImageTint",
+        "Description": "Determines whether the image tint follows the text color. When\nenabled, the normal, hovered, and pressed image tints use their\ncorresponding text colors. When disabled, the normal image tint\nis set independently and the hovered and pressed tints are\nderived from it. Defaults to true."
+      }
+    ],
+    "Methods": [],
+    "Events": []
+  },
+  {
     "FileName": "cuiCalendarDatePicker.html",
     "RelativePath": "controls/cuiCalendarDatePicker.html",
     "Kind": "Controls",
